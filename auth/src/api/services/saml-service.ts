@@ -40,7 +40,7 @@ export class SamlService extends SamlHandler {
         Logger.debug('SAML: Creating new user: ' + attributes.username);
 
         return this.makeBackendCall({
-            action: 'user.save_sso_account',
+            action: 'user.idm_save_user',
             data: [attributes]
         });
     }
