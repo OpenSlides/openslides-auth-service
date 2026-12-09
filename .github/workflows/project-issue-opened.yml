@@ -1,15 +1,21 @@
-name: Project automation
+name: Project automation (Backlog on issue opened)
 on:
   issues:
     types:
       - opened
       - reopened
 
+permissions:
+  contents: read
+
 jobs:
   issue_opened:
     name: Issue opened
-    uses: ./.github/workflows/project-automation.yml
-    secrets: inherit
+    uses: OpenSlides/OpenSlides/.github/workflows/project-automation.yml@main
+    secrets:
+      AUTOMATION_APP_ID: ${{ secrets.AUTOMATION_APP_ID }}
+      AUTOMATION_APP_INSTALLATION_ID: ${{ secrets.AUTOMATION_APP_INSTALLATION_ID }}
+      AUTOMATION_APP_PRIVATE_KEY: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
     with:
       resource_node_id: ${{ github.event.issue.node_id }}
       status_value: "Backlog"
