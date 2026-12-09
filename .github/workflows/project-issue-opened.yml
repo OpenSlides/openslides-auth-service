@@ -11,7 +11,7 @@ permissions:
 jobs:
   issue_opened:
     name: Issue opened
-    uses: OpenSlides/OpenSlides/.github/workflows/project-automation.yml@main
+    uses: ./.github/workflows/project-automation.yml
     secrets:
       AUTOMATION_APP_ID: ${{ secrets.AUTOMATION_APP_ID }}
       AUTOMATION_APP_INSTALLATION_ID: ${{ secrets.AUTOMATION_APP_INSTALLATION_ID }}
