@@ -61,7 +61,7 @@
     },
     "dependencies": {
         "argon2": "^0.45.3",
-        "axios": "^1.22.0",
+        "axios": "^1.23.0",
         "final-di": "^1.0.10-alpha.1",
         "ioredis": "^6.2.0",
         "jsonwebtoken": "^9.0.3",
